@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+kino_bot.db
+kino_bot.db-shm
+kino_bot.db-wal
+bot.log
